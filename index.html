@@ -3,11 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Car Owner</title>
+<title>Car Owner Contact</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
+
 *{
     margin:0;
     padding:0;
@@ -16,84 +17,125 @@
 }
 
 body{
-    background:linear-gradient(135deg,#0f172a,#1e3a8a,#2563eb);
+    min-height:100vh;
     display:flex;
     justify-content:center;
     align-items:center;
-    min-height:100vh;
+    background:linear-gradient(135deg,#223b8f,#4963c2);
     padding:20px;
 }
 
 .card{
-    width:360px;
-    background:rgba(255,255,255,.12);
-    backdrop-filter:blur(18px);
-    border:1px solid rgba(255,255,255,.2);
-    border-radius:25px;
-    padding:35px;
+
+    width:380px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(20px);
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:30px;
+    padding:35px 28px;
     text-align:center;
     color:white;
-    box-shadow:0 20px 45px rgba(0,0,0,.35);
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.35);
+
 }
 
 .car{
-    font-size:70px;
-    margin-bottom:10px;
+
+    margin-bottom:15px;
+
 }
 
-h1{
-    font-size:32px;
-    margin-bottom:8px;
+.car img{
+
+    width:220px;
+    max-width:100%;
+    display:block;
+    margin:auto;
+    filter:drop-shadow(0 10px 18px rgba(0,0,0,.35));
+
+}
+
+.plate{
+
+    font-size:38px;
+    font-weight:700;
+    letter-spacing:1px;
+    margin-top:15px;
+    margin-bottom:18px;
+
 }
 
 .subtitle{
-    color:#dbeafe;
-    margin-bottom:30px;
+
+    font-size:17px;
     line-height:1.6;
+    color:#d7defb;
+    margin-bottom:28px;
+
 }
 
-.button{
-    display:block;
-    width:100%;
-    padding:16px;
-    margin:15px 0;
+.btn{
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
     text-decoration:none;
-    color:white;
-    border-radius:14px;
-    font-size:18px;
+
+    width:100%;
+
+    padding:18px;
+
+    border-radius:16px;
+
+    font-size:21px;
     font-weight:600;
+
+    color:white;
+
+    margin-bottom:18px;
+
     transition:.25s;
+
+}
+
+.btn:hover{
+
+transform:translateY(-3px);
+
 }
 
 .call{
-    background:#2563eb;
-}
 
-.call:hover{
-    background:#1d4ed8;
-    transform:translateY(-3px);
+background:#2d63ff;
+
 }
 
 .whatsapp{
-    background:#25D366;
-}
 
-.whatsapp:hover{
-    background:#18b956;
-    transform:translateY(-3px);
+background:#25D366;
+
 }
 
 .note{
-    margin-top:25px;
-    font-size:14px;
-    color:#e2e8f0;
+
+margin-top:28px;
+font-size:16px;
+color:#e2e8ff;
+line-height:1.7;
+
 }
 
 .footer{
-    margin-top:25px;
-    font-size:12px;
-    color:#cbd5e1;
+
+margin-top:28px;
+font-size:15px;
+color:#d8dfff;
+
 }
+
 </style>
 
 </head>
@@ -102,33 +144,58 @@ h1{
 
 <div class="card">
 
-<div class="car">🚗</div>
+<div class="car">
 
-<h1>UP78HA5916</h1>
+<img src="venue.png" alt="Hyundai Venue">
 
-<p class="subtitle">
+</div>
+
+<div class="plate">
+
+UP78HA5916
+
+</div>
+
+<div class="subtitle">
+
 Need to contact me?<br>
-Choose one of the options below.
-</p>
 
-<a href="tel:+918858140614" class="button call">
-📞 Call Owner
+Choose one of the options below.
+
+</div>
+
+<a class="btn call"
+
+href="tel:+918858140614">
+
+📞&nbsp;&nbsp;Call Owner
+
 </a>
 
-<a href="https://wa.me/918858140614" class="button whatsapp">
-💬 WhatsApp
+<a class="btn whatsapp"
+
+href="https://wa.me/918858140614">
+
+💬&nbsp;&nbsp;WhatsApp
+
 </a>
 
 <div class="note">
+
 Please use only if necessary.<br>
+
 Thank you for your cooperation.
+
 </div>
 
 <div class="footer">
-Made with ❤️ for responsible parking
+
+Thank you for your cooperation.
+
 </div>
 
 </div>
 
 </body>
+
 </html>
